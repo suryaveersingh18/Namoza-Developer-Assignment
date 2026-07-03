@@ -1,4 +1,4 @@
-# Task 3 – Integration Design
+# Integration Design
 
 ## End-to-End Integration Architecture
 
